@@ -31,7 +31,6 @@ src/
 .DS_Store
 
 # local tooling
-.claude/
 *.log
 
 # Output of trying the app on real files in the source tree: cleaned copies
